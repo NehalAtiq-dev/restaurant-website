@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111110">
+    <link rel="icon" href="data:,">
+    <meta
+      name="description"
+      content="Discover Ember & Olive: seasonal ingredients, open-fire cooking and thoughtful hospitality in an intimate fine-dining setting."
+    >
+    <title>Ember &amp; Olive — A Taste Beyond Ordinary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announcement" aria-label="Announcement">
+      <span class="announcement__line" aria-hidden="true"></span>
+      <p>Experience Fine Dining at EMBER &amp; OLIVE</p>
+      <span class="announcement__line" aria-hidden="true"></span>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="wordmark" href="#home" aria-label="Ember and Olive, home">
+          <span>EMBER <span class="wordmark__amp">&amp;</span> OLIVE</span>
+          <span class="wordmark__caption">A TABLE WORTH REMEMBERING</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav__menu" id="primary-menu">
+          <a class="nav__link" href="#home">Home</a>
+          <a class="nav__link" href="#story">Our Story</a>
+          <a class="nav__link" href="#menu">Menu</a>
+          <a class="nav__link" href="#experience">Experience</a>
+          <a class="nav__link" href="#contact">Contact</a>
+          <a class="button button--gold nav__reservation" href="#reserve">Reserve a Table</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero__image"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=2400&amp;q=85"
+          alt="An intimate restaurant dining room set for an evening meal"
+          fetchpriority="high"
+        >
+        <div class="hero__content container">
+          <p class="eyebrow hero__eyebrow"><span></span> SEASONAL CUISINE · OPEN-FIRE SOUL</p>
+          <h1 id="hero-title">A Taste Beyond<br><em>Ordinary.</em></h1>
+          <p class="hero__description">
+            Thoughtfully sourced ingredients, the warmth of the flame, and a little room to linger.
+            Your evening begins here.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--gold" href="#menu">Explore Our Menu <span aria-hidden="true">↗</span></a>
+            <a class="button button--outline" href="#reserve">Reserve a Table</a>
+          </div>
+          <a class="hero__scroll" href="#story"><span></span> SCROLL TO DISCOVER</a>
+        </div>
+        <div class="hero__index" aria-hidden="true">01 — 05</div>
+      </section>
+
+      <section class="story section container" id="story" aria-labelledby="story-title">
+        <div class="story__visual">
+          <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+            alt="Warmly lit restaurant interior with carefully set tables"
+            loading="lazy"
+          >
+          <div class="story__stamp" aria-label="Made with intention">
+            <span>MADE WITH</span>
+            <span class="story__stamp-mark" aria-hidden="true">✳</span>
+            <span>INTENTION</span>
+          </div>
+          <span class="story__image-caption">A PLACE TO GATHER, A REASON TO STAY</span>
+        </div>
+        <div class="story__copy">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> OUR STORY</p>
+          <h2 class="section-title" id="story-title">Crafted<br>with <em>passion.</em></h2>
+          <p class="story__lead">Good food brings us together. Great food makes us remember.</p>
+          <p class="body-copy">
+            At Ember &amp; Olive, every plate starts with the season and ends with a story.
+            We bring the honest character of the fire together with the freshness of the
+            garden, making room for ingredients to speak for themselves.
+          </p>
+          <p class="body-copy">
+            This is a place for an unhurried dinner, a shared bottle, and one more thing for
+            the table. Thoughtfully made, warmly served, and always better together.
+          </p>
+          <a class="text-link" href="#experience">A little more about us <span aria-hidden="true">↗</span></a>
+          <div class="story__signature">Good things take <em>time.</em></div>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow"><span class="eyebrow__rule"></span> FROM OUR KITCHEN <span class="eyebrow__rule"></span></p>
+            <h2 class="section-title" id="menu-title">Discover our <em>signature menu.</em></h2>
+            <p class="section-heading__description">A few house favorites, shaped by the season and made to be shared.</p>
+          </div>
+          <div class="menu-grid">
+            <article class="dish-card">
+              <a class="dish-card__image" href="#reserve" aria-label="Ask about Truffle Mushroom Pasta">
+                <img
+                  src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                  alt="Fresh pasta finished with herbs and shaved cheese"
+                  loading="lazy"
+                >
+                <span class="dish-card__number">01</span>
+                <span class="dish-card__arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="dish-card__details">
+                <div class="dish-card__title-row">
+                  <h3>Truffle Mushroom Pasta</h3>
+                  <span class="dish-card__price">$28</span>
+                </div>
+                <p>Hand-cut ribbons, wild mushrooms, brown butter, aged parmesan.</p>
+                <span class="dish-card__note">HOUSE FAVORITE</span>
+              </div>
+            </article>
+            <article class="dish-card">
+              <a class="dish-card__image" href="#reserve" aria-label="Ask about Ember Grilled Steak">
+                <img
+                  src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                  alt="Fire-grilled steak served with fresh herbs"
+                  loading="lazy"
+                >
+                <span class="dish-card__number">02</span>
+                <span class="dish-card__arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="dish-card__details">
+                <div class="dish-card__title-row">
+                  <h3>Ember Grilled Steak</h3>
+                  <span class="dish-card__price">$42</span>
+                </div>
+                <p>Wood-fired cut, silky potato purée, charred shallot jus.</p>
+                <span class="dish-card__note">FROM THE FIRE</span>
+              </div>
+            </article>
+            <article class="dish-card">
+              <a class="dish-card__image" href="#reserve" aria-label="Ask about Mediterranean Garden Salad">
+                <img
+                  src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                  alt="Colorful garden salad with fresh seasonal vegetables"
+                  loading="lazy"
+                >
+                <span class="dish-card__number">03</span>
+                <span class="dish-card__arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="dish-card__details">
+                <div class="dish-card__title-row">
+                  <h3>Mediterranean Garden Salad</h3>
+                  <span class="dish-card__price">$19</span>
+                </div>
+                <p>Market greens, heirloom tomato, marinated olive, lemon dressing.</p>
+                <span class="dish-card__note">FROM THE GARDEN</span>
+              </div>
+            </article>
+          </div>
+          <p class="menu-disclaimer">Illustrative prices shown. Menu and seasonal ingredients may vary.</p>
+        </div>
+      </section>
+
+      <section class="special section container" aria-labelledby="special-title">
+        <div class="special__image">
+          <img
+            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1300&amp;q=85"
+            alt="A carefully plated seasonal dish, ready to be served"
+            loading="lazy"
+          >
+          <span class="special__image-label">THE CHEF'S TABLE · 01</span>
+        </div>
+        <div class="special__copy">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> A MOMENT FROM OUR KITCHEN</p>
+          <h2 class="section-title" id="special-title">The art of<br><em>fine dining.</em></h2>
+          <p class="body-copy">
+            There is a quiet kind of magic in simple things done exceptionally well.
+            A seasonal ingredient at its best. A flame that leaves its mark. A final
+            touch from the kitchen, just before the plate finds its way to you.
+          </p>
+          <p class="body-copy">
+            Our menus follow the rhythm of the market, with thoughtful pairings and
+            daily preparations that invite you to discover something new.
+          </p>
+          <a class="button button--outline special__button" href="#menu">Explore the Menu <span aria-hidden="true">↗</span></a>
+          <span class="special__aside" aria-hidden="true">MADE BY HAND, SERVED WITH HEART</span>
+        </div>
+      </section>
+
+      <section class="experience section" id="experience" aria-labelledby="experience-title">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow"><span class="eyebrow__rule"></span> THE EMBER &amp; OLIVE WAY <span class="eyebrow__rule"></span></p>
+            <h2 class="section-title" id="experience-title">More than a <em>meal.</em></h2>
+            <p class="section-heading__description">The best evenings have a way of staying with you.</p>
+          </div>
+          <div class="experience-grid">
+            <article class="experience-card">
+              <span class="experience-card__icon" aria-hidden="true">✳</span>
+              <span class="experience-card__number">01 / 03</span>
+              <h3>Exceptional Cuisine</h3>
+              <p>Season-led cooking, honest ingredients, and a little fire in every detail.</p>
+            </article>
+            <article class="experience-card">
+              <span class="experience-card__icon" aria-hidden="true">⌂</span>
+              <span class="experience-card__number">02 / 03</span>
+              <h3>Elegant Atmosphere</h3>
+              <p>Soft light, warm textures, and a table that feels like it was set just for you.</p>
+            </article>
+            <article class="experience-card">
+              <span class="experience-card__icon" aria-hidden="true">♡</span>
+              <span class="experience-card__number">03 / 03</span>
+              <h3>Unforgettable Moments</h3>
+              <p>Thoughtful hospitality gives every gathering a little more meaning.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section container" aria-labelledby="gallery-title">
+        <div class="gallery__heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__rule"></span> A GLIMPSE INSIDE</p>
+            <h2 class="section-title" id="gallery-title">A table for <em>the senses.</em></h2>
+          </div>
+          <span class="gallery__index">A COLLECTION OF MOMENTS · 2027</span>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-grid__item gallery-grid__item--tall">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="The warmly lit dining room, ready for the evening" loading="lazy">
+            <figcaption>AN EVENING AT THE TABLE</figcaption>
+          </figure>
+          <figure class="gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Thoughtful details and candlelight in the dining room" loading="lazy">
+            <figcaption>SET THE SCENE</figcaption>
+          </figure>
+          <figure class="gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="A chef preparing fresh ingredients in the kitchen" loading="lazy">
+            <figcaption>FROM OUR KITCHEN</figcaption>
+          </figure>
+          <figure class="gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="A colorful plate made with seasonal ingredients" loading="lazy">
+            <figcaption>MADE FOR SHARING</figcaption>
+          </figure>
+          <figure class="gallery-grid__item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="A softly lit dining room at dinner time" loading="lazy">
+            <figcaption>STAY A LITTLE LONGER</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="reservation" id="reserve" aria-labelledby="reservation-title">
+        <div class="reservation__ornament" aria-hidden="true">✳</div>
+        <div class="reservation__content container">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> AN EVENING TO LOOK FORWARD TO <span class="eyebrow__rule"></span></p>
+          <h2 class="section-title" id="reservation-title">Your table <em>awaits.</em></h2>
+          <p>For long dinners, first dates, and all the little things worth celebrating.</p>
+          <a class="button button--cream" href="mailto:hello@emberandolive.example?subject=Table%20enquiry">Reserve Your Experience <span aria-hidden="true">↗</span></a>
+          <span class="reservation__note">A SAMPLE CONTACT LINK — NO BOOKING SYSTEM IS CONNECTED</span>
+        </div>
+      </section>
+
+      <section class="contact section container" id="contact" aria-labelledby="contact-title">
+        <div class="contact__intro">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> FIND YOUR WAY TO US</p>
+          <h2 class="section-title" id="contact-title">Come on <em>in.</em></h2>
+          <p class="body-copy">A good evening starts with a warm welcome. We look forward to having you at our table.</p>
+        </div>
+        <div class="contact__details">
+          <div class="contact__item">
+            <h3>Visit</h3>
+            <address>24 Lantern Lane<br>Sample District, NY 10001<br><span>Fictional sample address</span></address>
+          </div>
+          <div class="contact__item">
+            <h3>Say hello</h3>
+            <a href="tel:+12125550184">+1 (212) 555-0184</a>
+            <a href="mailto:hello@emberandolive.example">hello@emberandolive.example</a>
+            <span>Sample contact details</span>
+          </div>
+          <div class="contact__item">
+            <h3>Opening hours</h3>
+            <p>Tuesday – Sunday<br>5:00 pm – 10:00 pm<br><span>Closed Monday · Sample hours</span></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer__main">
+          <div class="footer__brand">
+            <a class="wordmark wordmark--footer" href="#home">
+              <span>EMBER <span class="wordmark__amp">&amp;</span> OLIVE</span>
+              <span class="wordmark__caption">A TABLE WORTH REMEMBERING</span>
+            </a>
+            <p>Season-led cooking, a little fire,<br>and a reason to stay.</p>
+          </div>
+          <div class="footer__nav">
+            <h2>EXPLORE</h2>
+            <a href="#story">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer__social">
+            <h2>FOLLOW ALONG</h2>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook <span aria-hidden="true">↗</span></a>
+            <p>Social links are sample destinations.</p>
+          </div>
+          <a class="footer__back" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+        </div>
+        <div class="footer__bottom">
+          <p>© 2027 EMBER &amp; OLIVE. ALL RIGHTS RESERVED.</p>
+          <p>ILLUSTRATIVE RESTAURANT CONCEPT · SAMPLE DETAILS</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
